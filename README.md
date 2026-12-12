@@ -180,6 +180,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Shell Commands](https://github.com/Taitava/obsidian-shellcommands)** `🖥️` — Run OS terminal commands and custom scripts from Obsidian hotkeys or file events.
 * **[BulkPublish](https://github.com/azeemkafridi/obsidian-bulkpublish)** — Publish or schedule the current note or a selection to 15 social networks through BulkPublish, with channels set in frontmatter and embedded images uploaded with the post.
 * **[Chat to Markdown for Obsidian](https://github.com/artyomshimanski/obsidian-chat-to-markdown)** — Renders the Claude dashboards and ChatGPT interactive answers that the Chat to Markdown extension saves as HTML inside the note, in a sandboxed frame, and shows the extension's sync markers as short labels in Live Preview.
+* **[Wiro AI](https://github.com/wiroai/Wiro-Obsidian)** — Generates, edits and upscales images, makes video, speech and music, transcribes voice notes, and summarizes, rewrites or translates text with 1,000+ models from the Wiro AI catalog, saving each result in the vault and showing the price before each run (needs a Wiro AI API key).
 
 ### Read-It-Later, Citations & Sync
 
