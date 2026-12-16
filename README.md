@@ -318,6 +318,7 @@ Migrate existing archives into clean Obsidian-compatible Markdown.
 * **[ThreadDock](https://github.com/Juanwar89/threaddock)** — Open-source Chrome Side Panel extension (`chrome.storage.local`, zero cloud sync) that adds a live Table of Contents and cross-AI folders to ChatGPT, Claude, and Google Gemini, exporting full threads or starred turns only to Obsidian Markdown with YAML frontmatter, GFM tables, fenced code blocks, and LaTeX intact.
 * **[CleanTranscript (YouTube to Obsidian Markdown)](https://cleantranscript.com/youtube-to-markdown)** — Free, zero-login web tool, MIT CLI (`youtube-transcript-toolkit`), and minimal-permission Chrome/Edge/Firefox extensions (`activeTab` only, zero tracking) that convert public YouTube & Shorts captions into Obsidian Markdown with YAML frontmatter and clickable `[MM:SS](https://youtu.be/ID?t=SEC)` deep links.
 * **[ToMD (tomd.tools)](https://tomd.tools/?utm_source=awesome-obsidian&utm_medium=referral&utm_campaign=directory)** — Converts PDF, Word, Excel, PowerPoint, HTML and scans to Markdown files in the browser, which can be added to an Obsidian vault; files are processed on the device. Free tier; Pro paid.
+* **[Chat to Markdown Exporter](https://github.com/wiks-sq/chat-to-markdown)** — Open-source userscript and browser extension that exports the open ChatGPT or Claude conversation to Markdown with optional YAML frontmatter.
 
 ---
 
