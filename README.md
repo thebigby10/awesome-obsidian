@@ -301,6 +301,7 @@ Tools outside Obsidian that integrate with your vault via URIs, local files, or 
 * **[Raycast Obsidian Extension](https://www.raycast.com/marcjulian/obsidian)** `🖥️` `⭐` — Search notes, append to daily notes, capture quick thoughts, and open bookmarks on macOS from Raycast.
 * **[Alfred Obsidian Utilities](https://github.com/chrisgrieser/shimmering-obsidian)** `🖥️` — Comprehensive Alfred workflow for vault search, screenshot capture, and workspace switching.
 * **[Actions for Obsidian](https://actions.work/actions-for-obsidian)** — Deep Apple Shortcuts integration for iOS, iPadOS, and macOS (append/prepend, search, get properties).
+* **[Book Conqueror](https://bookconqueror.com)** `🖥️` — Native macOS PDF reader that saves a book's highlights and notes into a vault as a Markdown note with callouts and properties; closed source, with export included in the free version.
 * **[ContextFlow](https://github.com/PengheLiu/ContextFlow)** `🖥️` — Open-source (MIT), local-first Chrome reading workbench with zero-DOM CSS highlights, direct `obsidian://new` handoff, continuous single-file vault sync, and optional local coding agent Q&A over an authorized read-only notes folder.
 * **[Drafts](https://getdrafts.com/)** — Lightning-fast text capture app on iOS/macOS with native actions to send notes straight into Obsidian vaults.
 * **[Git Notes for KOReader](https://github.com/artengin/gitnotes.koplugin)** — KOReader plugin that downloads a vault from a GitHub repository to an e-reader and shows notes with working wikilinks, embedded images, callouts and properties.
