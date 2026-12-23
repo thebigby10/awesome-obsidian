@@ -217,6 +217,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 
 * **[PDF++](https://github.com/RyotaUshio/obsidian-pdf-plus)** `⭐` — Next-gen PDF workflow: copy text with automatic deep backlinks, multi-color highlights, and embed PDF regions without altering the source file.
 * **[Paste Image Rename](https://github.com/reorx/obsidian-paste-image-rename)** `⭐` — Automatically renames clipboard screenshots using the current note's title or custom date patterns.
+* **[QR Code & Barcode Scanner](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-obsidian)** - Reads the QR codes and barcodes in an image of the vault and inserts their text into a note, on the device.
 * **[Image Toolkit](https://github.com/sissilab/obsidian-image-toolkit)** — Click any embedded image to zoom, rotate, invert colors for dark mode, or inspect full-screen.
 * **[Annotator](https://github.com/elias-sundqvist/obsidian-annotator)** — Side-by-side annotation viewer for PDF and EPUB files stored in your vault.
 * **[Local Images Plus](https://github.com/Sergei-Korneev/obsidian-local-images-plus)** — Downloads external web images referenced in notes into local folders to prevent link rot.
