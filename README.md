@@ -191,6 +191,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Chat to Markdown for Obsidian](https://github.com/artyomshimanski/obsidian-chat-to-markdown)** — Renders the Claude dashboards and ChatGPT interactive answers that the Chat to Markdown extension saves as HTML inside the note, in a sandboxed frame, and shows the extension's sync markers as short labels in Live Preview.
 * **[Wiro AI](https://github.com/wiroai/Wiro-Obsidian)** — Generates, edits and upscales images, makes video, speech and music, transcribes voice notes, and summarizes, rewrites or translates text with 1,000+ models from the Wiro AI catalog, saving each result in the vault and showing the price before each run (needs a Wiro AI API key).
 * **[Mengram](https://github.com/alibaizhanov/mengram/tree/main/obsidian-plugin)** — Syncs your vault with Mengram's AI memory so notes become searchable knowledge that AI agents can use.
+* **[VaultBridge AI](https://github.com/Shah-Limon/obsidian-vaultbridge-ai)** `🖥️` — Connects your Obsidian vault to local LLMs (Ollama, LM Studio) or OpenAI-compatible APIs with zero-dependency secret redaction, folder allowlists, and an optional localhost `127.0.0.1` MCP bridge for Cursor and Claude Desktop (MIT free core; optional offline Pro unlock).
 
 ### Read-It-Later, Citations & Sync
 
