@@ -177,6 +177,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Agate](https://github.com/Casyfill/Agate)** — Create interactive, data-driven visualizations in Obsidian using Vega and Vega-Lite, with dynamic data, native Bases views, and extensive flexibility in chart types and visual design.
 * **[Table Extended](https://github.com/alx-plugins/table-extended)** — Adds cell merging (`colspan`/`rowspan`) and multi-line cells to Markdown tables.
 * **[Edit CSV](https://github.com/jon-heard/obsidian-csv-table)** — Open and edit `.csv` files directly in a spreadsheet grid inside Obsidian.
+* **[Obsidian Bases Formula Recipes](https://github.com/fbq4thgt/obsidian-bases-recipes)** — Copy-paste formulas and filters for the core Bases plugin (dates, numbers, text, lists) plus common pitfalls, each tested in Obsidian 1.15.
 
 ### AI, LLMs & Automation
 
