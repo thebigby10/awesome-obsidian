@@ -359,6 +359,7 @@ Migrate existing archives into clean Obsidian-compatible Markdown.
 * **[Page2AI](https://github.com/igorsaevets/page2ai-extension)** — Chrome extension that converts webpages to LLM-ready Markdown with rich YAML frontmatter; runs 100% locally.
 * **[YouTube Transcript Export](https://microsoftedge.microsoft.com/addons/detail/glplffbabkidmgboinalcdjelenheall)** — Microsoft Edge extension that saves a YouTube video's own caption track as Markdown (also TXT, SRT, VTT) for an Obsidian vault, entirely locally with no account and no uploads. Free unlimited single-video export; one-time Pro adds playlist batch and bilingual export.
 * **[Exportr](https://exportr.averixforge.com)** ? Local-first Chrome and Firefox extension that exports ChatGPT, Claude, and Gemini conversations to Obsidian Markdown (YAML frontmatter, callouts, LaTeX math, tables, fenced code blocks), Vector PDF, native Word (`.docx`), HTML, JSON, and ZIP with zero chat text uploaded; free for Markdown, TXT, JSON, and Context Handoff, with optional one-time Pro.
+* **[Web2MD Text to Markdown](https://web2md.org/text-to-markdown)** — Free browser converter that turns text pasted from Google Docs, Word, Notion or webpages into clean Markdown or a `.md` file for your vault; no account, nothing uploaded.
 
 ---
 
