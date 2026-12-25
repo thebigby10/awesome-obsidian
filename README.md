@@ -212,6 +212,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Citations](https://github.com/hans/obsidian-citation-plugin)** — Search BibTeX / CSL-JSON libraries and generate standardized literature notes.
 * **[TikZJax](https://github.com/artisticat1/obsidian-tikzjax)** — Compile and render LaTeX TikZ graphics and commutative diagrams natively.
 * **[Admonition](https://github.com/javalent/admonitions)** — Create custom callout blocks (Theorem, Proof, Lemma, Example) with tailored icons and colors. *Core callouts (`> [!note]`) now cover most styling needs — reach for this only when you need custom callout types.*
+* **[Paper Sets](https://github.com/ahulax/paper-sets)** — Export test questions in a note to a Word student paper and answer key for free. A one-time paid license adds shuffled versions A to F, their keys and a marking grid.
 
 ### Media, PDF & Attachments
 
