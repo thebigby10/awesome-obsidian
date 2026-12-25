@@ -79,6 +79,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Waypoint](https://github.com/IdreesInc/Waypoint)** — Automatically generates and updates dynamic Maps of Content (MOCs) inside folder notes.
 * **[Zoottelkeeper](https://github.com/akosbalasko/zoottelkeeper-obsidian-plugin)** — Maintains automated index files across your folder hierarchy.
 * **[Buttons](https://github.com/shabegom/buttons)** — Create clickable inline buttons to trigger templates, open links, or run commands.
+* **[Fieldmerge](https://github.com/ahulax/fieldmerge)** — Fill your Word templates with note properties. Filling from one note at a time is free; a one-time paid license adds folder and base batch filling and repeating table rows.
 
 ### Task & Project Management
 
