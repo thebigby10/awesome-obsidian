@@ -202,6 +202,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Slurp](https://github.com/inhumantsar/slurp)** — Paste any URL to download the article as clean, formatted Markdown directly into your note.
 * **[specgit for Obsidian](https://github.com/fnfirst/specgit-obsidian)** — Live multiplayer editing, background sync to draft reviews, inline GitHub pull request comments, and free vault upload to a GitHub repository.
 * **[Helenite](https://helenite.net)** — End-to-end encrypted Obsidian sync hosted on your own computer instead of a third-party cloud, with QR + four-word pairing for iPhone and Android (paid with 7-day card-free trial; host PC must be running to sync).
+* **[VoxCarrel](https://github.com/gvdb-dev/voxcarrel-obsidian)** `🖥️` — Shows the book a note is about in the side panel, with cover, series and formats owned, from a VoxCarrel library on the same Mac.
 
 ### Academic, Math & Science
 
