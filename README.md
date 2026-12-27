@@ -141,6 +141,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Longform](https://github.com/kevboh/longform)** — Manage multi-chapter books, screenplays, and theses with scene reordering and manuscript compilation.
 * **[cMenu](https://github.com/chetachiezikeuzor/cMenu-Plugin)** — Compact floating formatting palette for quick text styling.
 * **[Slash Commander](https://github.com/phibr0/obsidian-slash-commander)** — Trigger any Obsidian command via a customizable `/` slash menu.
+* **[Slashtype](https://github.com/founden-bot/slashtype-obsidian)** — Expands `/keyword` text snippets while you type on desktop and mobile, with date, clipboard, selection and cursor placeholders, and skips code blocks, URLs and file paths.
 * **[Auto Link Title](https://github.com/zolrath/obsidian-auto-link-title)** — Automatically fetches the webpage title when pasting raw URLs.
 * **[Paste URL into selection](https://github.com/denolehov/obsidian-url-into-selection)** — Pasting a URL over highlighted text wraps it automatically as `[selection](url)`.
 * **[Novel Word Count](https://github.com/isaaclyman/novel-word-count-obsidian)** — Displays word, character, and page counts next to files and folders in the File Explorer.
