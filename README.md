@@ -310,6 +310,7 @@ Tools outside Obsidian that integrate with your vault via URIs, local files, or 
 * **[Notes Backdrop](https://github.com/william-ricchiuti/notes-backdrop-web)** `🖥️` — Web version that turns your Obsidian vault graph into a live desktop wallpaper with tag-colored clusters and 34 presets for macOS, Windows, and Linux.
 * **[Obsidian Server Stack](https://github.com/Jacob-Stokes/obsidian-server-stack)** — Easy-to-set-up, self-hosted, headless Obsidian server that keeps vaults in sync with your devices through Obsidian Sync, Self-hosted LiveSync or Git, and makes them available to AI tools over MCP.
 * **[PackReady](https://github.com/Foxy9795/packready)** `🖥️` — Check local vaults for missing wiki links, embedded files and Canvas file references before going offline.
+* **[Pin](https://github.com/Sonnik73/Pin)** — Offline Android and Windows planner that exports tasks and linked notes to a Markdown folder that opens in Obsidian.
 * **[Quick Capture / Fleeting Notes](https://github.com/fleetingnotes/fleeting-notes-flutter)** — Lightweight mobile scratchpad syncing quick ideas directly into Obsidian.
 * **[SQLite Graph Memory](https://github.com/tonydzi/sqlite-graph-memory)** `🖥️` — Local MCP server and CLI that indexes a Markdown vault into SQLite and follows wikilinks to find related notes for Claude Code, Cursor, or Codex.
 * **[Sumi](https://sumi.mikaili.io)** - Native outliner for iOS, iPadOS and macOS that opens an Obsidian vault folder in place and edits its Markdown files directly.
