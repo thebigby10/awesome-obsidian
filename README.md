@@ -224,6 +224,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Media Extended](https://github.com/PKM-er/media-extended)** — Embed YouTube, Vimeo, and local videos with clickable timestamp links and playback speed controls.
 * **[YouTube Transcript](https://github.com/tubeagentkit/youtube-transcript-obsidian)** — Inserts a YouTube video's transcript at the cursor or creates a new note with source, channel and language properties, with optional clickable timestamps; requires a getyoutubetranscript.com API key.
 * **[NiceScribe](https://github.com/nicescribe/nicescribe-obsidian)** — Transcribe audio files, video recordings, or YouTube links and sync timestamped, speaker-labeled transcripts and AI summaries into your vault via OAuth 2.1 (desktop and mobile; requires a NiceScribe account, 2 hours/month free).
+* **[Scholar PDF](https://github.com/prdai-archive/obsidian-scholar-pdf)** — PDF++ fork that adds a selection popup for highlights and comments, an annotation sidebar, and one Markdown annotation file per PDF; installs through BRAT.
 * **[TranscriptFetch](https://github.com/TranscriptFetch/obsidian-transcriptfetch)** - Inserts transcripts of YouTube, TikTok and Instagram videos into notes with timestamps, using a TranscriptFetch API key.
 * **[Image Upload Toolkit](https://github.com/addozhang/obsidian-image-upload-toolkit)** — Uploads local images to Imgur, GitHub, Cloudflare R2, AWS S3 and other hosts and rewrites the Markdown links; useful when publishing to static sites.
 
