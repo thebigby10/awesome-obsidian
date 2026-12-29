@@ -264,6 +264,7 @@ Install via **Settings → Appearance → Themes → Manage**. Many pair with **
 * **[Obsidian Nord](https://github.com/insanum/obsidian_nord)** / **[Obsidian Gruvbox](https://github.com/insanum/obsidian_gruvbox)** — Faithful ports of the classic Arctic Nord and warm retro Gruvbox palettes.
 * **[Tokyo Night](https://github.com/tcmmichaelb139/obsidian-tokyo-night)** / **[Dracula Official](https://github.com/dracula/obsidian)** — Developer-favorite dark themes with crisp syntax contrast.
 * **[Transparent](https://github.com/Oczko24/Obsidian-transparent)** — Minimalistic transparent theme with frosted glass blur, True Glass OS opacity, fluid animations, light/dark modes, Style Settings customization, and mobile support.
+* **[Yomi Reading](https://github.com/yomilab/yomi-theme-obsidian)** — Quiet pure black-and-white theme designed for focused long-form reading in light and dark modes.
 
 ---
 
