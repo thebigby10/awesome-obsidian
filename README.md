@@ -210,6 +210,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Enhancing Export](https://github.com/mokeyish/obsidian-enhancing-export)** `🖥️` — GUI wrapper around Pandoc supporting dozens of academic and publishing export formats.
 * **[HWPX Export](https://github.com/nanikastudio/obsidian-hwpx-export)** — Exports the current note or a whole folder to Hancom Hangul `.hwpx` files (OWPML 1.x) fully offline; free for single-note export, one-time Pro for batch export, wikilink cleanup, frontmatter tables and Korean font and margin presets.
 * **[Citations](https://github.com/hans/obsidian-citation-plugin)** — Search BibTeX / CSL-JSON libraries and generate standardized literature notes.
+* **[DocReady Export](https://github.com/errachakmed-png/docready-export)** — Exports notes to Word and PDF without Pandoc. Free single-note export, with optional paid folder merging and custom Word templates.
 * **[TikZJax](https://github.com/artisticat1/obsidian-tikzjax)** — Compile and render LaTeX TikZ graphics and commutative diagrams natively.
 * **[Admonition](https://github.com/javalent/admonitions)** — Create custom callout blocks (Theorem, Proof, Lemma, Example) with tailored icons and colors. *Core callouts (`> [!note]`) now cover most styling needs — reach for this only when you need custom callout types.*
 
