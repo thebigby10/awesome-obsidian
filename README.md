@@ -186,6 +186,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 
 * **[AI Detector by AssetFeed](https://github.com/assetfeed/obsidian-ai-detector)** — Checks the current note or selected text for AI-written content and shows the estimated AI-written share, the verdict and the flagged paragraphs (English only, needs an AssetFeed API key).
 * **[AI Session Atlas](https://github.com/OlegTestov/obsidian-ai-session-atlas)** `🖥️` — Searches, monitors and resumes local Claude Code, Codex, OpenCode and Antigravity sessions, with live session cards, usage statistics and agent terminal tabs; macOS only.
+* **[Automatio](https://github.com/automatio-co/automatio-obsidian)** — Researches a question into your note with sources, saves web pages as Markdown and gives selected text to an AI agent; needs a paid-service API key with free starting credits.
 * **[Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)** `⭐` — Local and cloud AI embeddings that surface semantically related notes in real time alongside a vault-aware chat assistant.
 * **[Copilot](https://github.com/logancyang/obsidian-copilot)** `⭐` — Multi-provider AI assistant (OpenAI, Anthropic, Gemini, Ollama) for note chatting, vault QA, and custom prompts.
 * **[Text Generator](https://github.com/nhaouari/obsidian-text-generator-plugin)** — Generate summaries, outlines, and completions directly in the editor using customizable prompt templates.
