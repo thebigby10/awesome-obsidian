@@ -181,6 +181,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Table Extended](https://github.com/alx-plugins/table-extended)** — Adds cell merging (`colspan`/`rowspan`) and multi-line cells to Markdown tables.
 * **[Edit CSV](https://github.com/jon-heard/obsidian-csv-table)** — Open and edit `.csv` files directly in a spreadsheet grid inside Obsidian.
 * **[Obsidian Bases Formula Recipes](https://github.com/fbq4thgt/obsidian-bases-recipes)** — Copy-paste formulas and filters for the core Bases plugin (dates, numbers, text, lists) plus common pitfalls, each tested in Obsidian 1.15.
+* **[Product Recall Check](https://github.com/woozi3747-ctrl/product-recall-check)** — Community plugin that checks the products in your notes against official U.S. CPSC and FDA recall lists on your device without sending product names anywhere; a "no match" result does not mean a product is safe.
 
 ### AI, LLMs & Automation
 
