@@ -153,6 +153,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[StoryLine](https://github.com/PixeroJan/obsidian-storyline)** — Book-planning workspace with corkboard, timeline, plotlines, and character tracking for long-form fiction. *Caveat: character relationships don't sync bidirectionally, so the cast list has to be maintained by hand.*
 * **[Doubleshift](https://community.obsidian.md/plugins/obsidian-doubleshift)** — Trigger commands by double-pressing a modifier key (e.g. Shift+Shift).
 * **[Tandem Comments](https://github.com/leonpawelzik/obsidian-tandem-comments)** — Google Docs-style comment threads anchored to quoted text and stored in a fenced block at the end of the note, so the prose stays untouched.
+* **[LinkOpen](https://github.com/inlife/obsidian-linkopen)** — Copies an https link to the current note, heading, or block that stays clickable in apps that only accept web links.
 
 
 ### UI, Layout & Navigation
