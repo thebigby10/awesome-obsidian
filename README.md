@@ -94,6 +94,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Supercharged Links](https://github.com/mdelobelle/obsidian-supercharged-links)** — Style internal links dynamically with icons and colors based on the target note's YAML properties or tags.
 * **[TaskNotes](https://github.com/callumalpass/tasknotes)** — Note-based task management where every task is its own Markdown note, with Bases-powered list, Kanban, and calendar views plus Pomodoro and time tracking.
 * **[Kiri Focus Timer](https://github.com/kiriproject/kiri-obsidian-plugin)** — Sidebar focus timer for tasks in your notes, with breaks, locally generated brown, pink or white noise and a focus log in the daily note.
+* **[Client Timesheets](https://github.com/Mrgoldmass/client-timesheets)** — Reports time tracked with TaskNotes, Super Simple Time Tracker, or Timekeep by client, project, or tag, with CSV export and PDF timesheets. Clean PDF and Excel files need a one-time paid unlock.
 
 ### Calendar & Daily Notes
 
