@@ -175,6 +175,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 ### Data, Databases & Spreadsheets
 
 * **[Advanced Tables](https://github.com/tgrosinger/advanced-tables-obsidian)** `⭐` — Excel-like keyboard navigation (`Tab`/`Enter`), auto-padding, sorting, and spreadsheet formulas in Markdown tables.
+* **[Bases Dataview Migrator](https://github.com/void-vera/bases-dataview-migrator)** - Converts Dataview TABLE and LIST DQL blocks and inline key:: value fields into native Obsidian Bases YAML views and frontmatter locally.
 * **[DB Folder](https://github.com/RafaelGB/obsidian-db-folder)** — Notion-style relational databases built on top of folders, tags, or Dataview queries.
 * **[Charts](https://github.com/phibr0/obsidian-charts)** — Render interactive Chart.js visualizations (Line, Bar, Pie, Radar) from Markdown tables or DataviewJS.
 * **[Agate](https://github.com/Casyfill/Agate)** — Create interactive, data-driven visualizations in Obsidian using Vega and Vega-Lite, with dynamic data, native Bases views, and extensive flexibility in chart types and visual design.
