@@ -408,6 +408,7 @@ Explore ready-made architectures to learn PKM workflows by example.
 * **[COG Second Brain](https://github.com/huytieu/COG-second-brain)** — Starter vault run by AI coding agents (Claude Code, Cursor, Kiro, Gemini CLI, Codex) with 49 skills for braindump capture, daily briefs, weekly reviews, a people CRM, and knowledge consolidation.
 * **[Obsidian Web Clipper Templates for Scientific Articles](https://github.com/js-c137/obsidian-web-clipper-templates)** — Web Clipper templates for 16 academic publishers (Elsevier, Wiley/AGU, Springer, IEEE, AIP, arXiv and more) that save literature notes with uniform properties, full text, LaTeX equations, and references.
 * **[JDAK — Johnny Decimal Agent Kit](https://github.com/kenmazaika/jdak-template)** — MIT-licensed starter Obsidian vault organized with Johnny Decimal folders so an AI agent can navigate, file notes, and extend the structure.
+* **[AI Second Brain Starter](https://github.com/yanfuh199-hash/ai-second-brain-starter)** — MIT-licensed plain-Markdown starter pack with 10 structured AI prompts (Engineering, Research, Product, Writing, Decisions) and 3 YAML frontmatter templates (Technical RFC, Research Paper Synthesis, Weekly Review) for Obsidian and Notion.
 
 ---
 
